@@ -3,6 +3,18 @@
 A **static** multi-game site (studio landing page + one page per game + a privacy
 policy per game). No build step, no backend — just HTML/CSS. Perfect for Vercel.
 
+## Block Puzzle added — December 25, 2026
+
+- `/games/block-puzzle` — 7,580 levels, snakes, hints, coins, frogs, themes, FAQ and eight screenshots.
+- `/privacy/block-puzzle` — on-device progress, AdMob banner and rewarded ads, Unity diagnostics, support.
+- `/support/block-puzzle`, `/terms/block-puzzle` and `/block-puzzle-data-deletion` (no accounts, so
+  deletion is clearing the device storage; also linked from `/data-deletion#block-puzzle`).
+- The homepage and contact page include Block Puzzle. Scoped styles: `assets/css/block-puzzle.css`.
+
+Package `com.amgames.blockpuzzle`. Images come from `F:/games/Pass the frog/play console assets`.
+No Play listing URL exists yet, so the page has no install button. Not deployed or pushed.
+Code evidence and open release points: `_templates/block-puzzle-release-review.txt`.
+
 ## Zombie City added — October 8, 2026
 
 - `/games/zombie-city` — 20 levels across Cedar Crossing and Nightfall District,

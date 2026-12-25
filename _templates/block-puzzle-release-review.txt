@@ -1,0 +1,24 @@
+BLOCK PUZZLE WEBSITE — DECEMBER 25, 2026
+
+Pages: game, privacy, terms, support and data deletion. Homepage, contact and data-deletion updated.
+Package: com.amgames.blockpuzzle. Studio: AM-Games. Support: amgames.developer@gmail.com
+
+CODE EVIDENCE (F:/games/Pass the frog)
+Assets/PassTheFrog/PondPath.cs, Resources/FrogPond/Levels.bytes: 7,580 ordered levels, four bands.
+Assets/PassTheFrog/PondGame.cs: saved values (PlayerPrefs only), hints, coins, no accounts.
+Assets/PassTheFrog/PondAds.cs: AdMob banner and rewarded video. TEST ad unit IDs at the moment.
+Assets/PassTheFrog/PondStore.cs: hint packs cost coins. Coin packs stay hidden until a real payment service is connected.
+ProjectSettings/UnityConnectSettings.asset: engine diagnostics on, Unity Analytics off. No Firebase.
+ProjectSettings/ProjectSettings.asset: Android API 26 minimum, ARM64, target API 36.
+
+BEFORE RELEASE
+- Real AdMob app and unit IDs in the game; app-ads.txt already lists the studio's publisher ID.
+- The game has no Google consent form (UMP) yet, so the privacy policy does not mention one. Google
+  requires a certified consent platform for personalised ads in the EEA, UK and Switzerland.
+- Coin packs are hidden. If Google Play Billing is connected later, update privacy, terms and the store forms.
+- Update the privacy, terms and game pages if any of the above changes. Add the Play URL when it exists.
+
+SOURCES
+https://developers.google.com/admob/unity/privacy/play-data-disclosure
+https://support.google.com/googleplay/android-developer/answer/9866151
+https://support.google.com/googleplay/android-developer/answer/9859152
