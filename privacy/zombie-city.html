@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Zombie City Privacy Policy | AM-Games</title>
-<meta name="description" content="How Zombie City handles local progress, Google sign-in, cloud saves, rewarded ads and support requests. Learn about your privacy and deletion choices." />
+<meta name="description" content="How Zombie City handles local progress, Google sign-in, cloud saves, purchases, ads, ad measurement and support requests. Learn about your privacy and deletion choices." />
 <link rel="icon" type="image/png" href="/assets/img/zombie-city-icon.png" />
 <link rel="stylesheet" href="/assets/css/style.css" />
 <link rel="stylesheet" href="/assets/css/zombie-city.css" />
@@ -14,35 +14,43 @@
 <header class="nav"><div class="wrap"><a class="brand" href="/" aria-label="AM-Games home"><span class="logo" aria-hidden="true">🎮</span><span class="long">AM-Games</span></a><nav aria-label="Main navigation"><a href="/#games">Games</a><a href="/games/zombie-city">Zombie City</a><a href="/support/zombie-city">Support</a></nav></div></header>
 <main id="main"><section class="city-legal"><div class="wrap prose">
 <h1>Zombie City Privacy Policy</h1>
-<p class="updated">AM-Games · Last updated: October 8, 2026</p>
+<p class="updated">AM-Games · Last updated: December 26, 2026</p>
 <p><strong>AM-Games</strong> provides Zombie City, the Android game identified as <strong>com.amgames.zombiecity</strong>. This policy explains the information handled by the game, its connected services and our support team. Contact <a href="mailto:amgames.developer@gmail.com">amgames.developer@gmail.com</a> for privacy questions.</p>
 <p>Google sign-in is optional. You can keep playing with a local save. Advertising and technical services may process information when you are online even if you have not signed in.</p>
 <p><a href="/zombie-city-data-deletion">Request account or data deletion</a> · <a href="#retention">Retention</a> · <a href="#choices">Your choices</a></p>
 
 <h2 id="device-progress">Progress on your device</h2>
-<p>Zombie City saves your money and gems, completed levels and best stars, selected level, gun upgrades and skin, daily-reward claim status, and control, sound, display and shooting preferences. Local storage allows you to continue playing without a cloud account. These settings and records stay on the device unless included in the cloud backup described below.</p>
+<p>Zombie City saves your money and gems, completed levels and best stars, selected level, owned and selected guns, gun upgrades and skin, daily-reward claim status, whether a signed-in account has Premium, and control, sound, display and shooting preferences. Local storage allows you to continue playing without a cloud account. These settings and records stay on the device unless included in the cloud backup described below.</p>
 
 <h2 id="google-account">Optional Google sign-in</h2>
 <p>When you choose <strong>User &gt; Sign in with Google</strong> from Home, Google and Firebase Authentication verify your account. The game receives your account identifier, email address and any display name and profile-photo URL supplied by Google. It uses these to identify your backup and show the connected account. Your profile photo is downloaded from its provider to display in the game. Zombie City does not receive your Google password.</p>
 <p>Firebase handles the sign-in session. Choosing <strong>Sign Out</strong> disconnects your account on that device and keeps your local progress. It does not delete the account or cloud save.</p>
 
 <h2 id="cloud-save">Cloud backup</h2>
-<p>Cloud Firestore stores your game money, gems, level stars, selected level, gun upgrade levels, gun skin and daily-reward claim status, associated with your Firebase account identifier. Save-version, revision and update-time information help synchronize backups and detect conflicting saves.</p>
+<p>Cloud Firestore stores your game money, gems, level stars, selected level, best earnings, owned and selected guns, gun upgrade levels, gun skin and daily-reward claim status, associated with your Firebase account identifier. Save-version, revision and update-time information help synchronize backups and detect conflicting saves.</p>
 <p>We use this information to back up, restore and synchronize progress. The save is not a public profile or leaderboard. If device and cloud saves differ, the game asks which to keep; selecting one replaces the other. Control and audio preferences are not included in the current cloud backup.</p>
 
-<h2 id="advertising">Rewarded advertising</h2>
-<p>Zombie City uses Google AdMob for optional rewarded ads. You can choose to watch an available ad to revive or multiply a daily reward. Ads are shown after you select the relevant Watch Ad option. The advertising service can initialize and request or preload ads before you choose to watch one, subject to its consent checks.</p>
+<h2 id="purchases">Purchases</h2>
+<p>The game offers optional real-money purchases, such as Premium and certain guns, through Google Play. You need to sign in before buying, so that the purchase can be linked to your game account. Google processes the payment under its own terms and privacy policy. We do not receive your card or other payment details.</p>
+<p>Google Play gives the game the product, order number, purchase time and purchase status. The game gives Google Play a coded form of your game account identifier, so that a purchase stays with the account that made it. We store the product, order number and purchase time with your game account in Cloud Firestore, to restore your purchases on your devices.</p>
+<p>Shop packs and gun upgrades that show a game-money price use in-game currency only.</p>
+
+<h2 id="advertising">Advertising</h2>
+<p>Zombie City uses Google AdMob for two kinds of ads. <strong>Rewarded ads</strong> are optional: you choose a Watch Ad option to receive the benefit shown, such as a revive, ammunition or a larger reward. <strong>Full-screen ads</strong> can appear automatically after a completed level or mission. Accounts with Premium do not see these automatic ads. The advertising service can initialize and request or preload ads before one is shown, subject to its consent checks.</p>
 <p>Google's advertising SDK processes IP addresses, which can indicate approximate location; app and ad interactions; diagnostic information; and device or account identifiers, including the Android advertising ID when available. Google uses this information for advertising, measurement and fraud prevention. See <a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google's Mobile Ads data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>The game uses Google's consent interface when required. When Google requires a privacy-options entry, <strong>Settings &gt; Ad Privacy</strong> lets you revisit those choices. Available options depend on your region and Google's requirements. You can also manage your advertising ID in Android settings. Choosing not to watch an ad does not itself prevent all SDK processing.</p>
-<p>Shop packs and gun upgrades use in-game currency. The current game does not collect payment-card information or offer real-money purchases.</p>
+
+<h2 id="ad-measurement">Measuring our own advertising (Meta)</h2>
+<p>We advertise Zombie City on Facebook, Instagram and other Meta services. The game includes the Meta (Facebook) SDK so that we can learn whether those ads lead to installs and play. It sends Meta information about app installs and openings, levels reached, and purchases (product, price and currency), together with device and app information, your IP address, and the Android advertising ID when available. Meta can use this information to measure and deliver ads, as described in <a href="https://www.facebook.com/privacy/policy/">Meta's Privacy Policy</a>. We do not send Meta your name, email address or saved game.</p>
+<p>In regions where Google's consent form tells the game that European consent rules apply, the Meta SDK starts only if you agree to the related advertising purposes and to Meta as a partner. If you later withdraw that choice in <strong>Settings &gt; Ad Privacy</strong>, the game stops sending these events. In other regions the SDK works without that form. You can delete or reset your advertising ID in Android settings, and manage how Meta uses activity from other apps in your Meta account settings.</p>
 
 <h2 id="diagnostics">Technical information</h2>
 <p>Zombie City is built with Unity and has engine diagnostics enabled. Unity may process technical app, device, performance and error information to support engine reliability and compatibility. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's Game Player and App User Privacy Policy</a> for its practices and available privacy choices.</p>
-<p>The current game does not integrate Firebase Analytics or Firebase Crashlytics. This does not remove the advertising SDK's measurement or the technical processing described above.</p>
+<p>The current game does not integrate Firebase Analytics or Firebase Crashlytics. This does not remove the measurement by the advertising and Meta SDKs or the technical processing described above.</p>
 
 <h2 id="support">Support and service providers</h2>
 <p>If you email us, we receive your email address, message and any attachments you choose to send. We use them to answer questions, investigate problems, verify account ownership and handle data requests. Send only what is needed; never send a password, verification code or sign-in token.</p>
-<p>Google/Firebase provides sign-in and cloud storage; Google AdMob provides advertising; Google Gmail handles support email; and Unity provides engine technology and related diagnostics. These providers may process data in countries other than yours. Their linked policies describe their handling of information. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy and security information</a>.</p>
+<p>Google/Firebase provides sign-in and cloud storage; Google Play processes purchases; Google AdMob provides advertising; Meta measures our advertising; Google Gmail handles support email; and Unity provides engine technology and related diagnostics. These providers may process data in countries other than yours. Their linked policies describe their handling of information. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy and security information</a>.</p>
 <p>When you visit this website, the hosting service receives ordinary connection information such as your IP address, requested page and browser information to deliver and protect the site. The Zombie City pages do not add analytics scripts, advertising scripts or a website account system. Email links open your chosen email application.</p>
 
 <h2 id="security">Security</h2>
@@ -52,6 +60,7 @@
 <ul>
   <li><strong>Local progress:</strong> stays on your device until you clear app storage or otherwise remove it. Android backup and restore settings may restore a copy later.</li>
   <li><strong>Game account and cloud save:</strong> retained to provide your account and backup until deletion is completed. Request deletion of both your Zombie City Firebase Authentication account and associated Firestore save by email.</li>
+  <li><strong>Purchase records:</strong> kept with your game account to restore purchases, and removed when that account is deleted. After that, the purchases may no longer be restored in the game. Google keeps its own order records.</li>
   <li><strong>Advertising and technical records:</strong> subject to the relevant provider's retention and deletion processes. Removing the game account does not automatically erase these separate records.</li>
   <li><strong>Support correspondence:</strong> kept as needed to handle your request and follow-up. You may request deletion of messages or attachments.</li>
 </ul>

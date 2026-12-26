@@ -15,6 +15,12 @@ Package `com.amgames.blockpuzzle`. Images come from `F:/games/Pass the frog/play
 No Play listing URL exists yet, so the page has no install button. Not deployed or pushed.
 Code evidence and open release points: `_templates/block-puzzle-release-review.txt`.
 
+## Zombie City policies updated — December 26, 2026
+
+`/privacy/zombie-city`, `/terms/zombie-city` and `/zombie-city-data-deletion` now cover Google Play
+purchases, automatic full-screen AdMob ads and the Meta SDK. When handling a deletion request, also
+delete `players/{uid}/purchases` in Firestore.
+
 ## Zombie City added — October 8, 2026
 
 - `/games/zombie-city` — 20 levels across Cedar Crossing and Nightfall District,
